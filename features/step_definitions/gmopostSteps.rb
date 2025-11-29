@@ -1,5 +1,28 @@
+def quantity_field_for(item_name)
+  case item_name
+  when '3 Person Dome Tent' then 'QTY_TENTS'
+  when 'External Frame Backpack' then 'QTY_BACKPACKS'
+  when 'Glacier Sun Glasses' then 'QTY_GLASSES'
+  when 'Padded Socks' then 'QTY_SOCKS'
+  when 'Hiking Boots' then 'QTY_BOOTS'
+  when 'Back Country Shorts' then 'QTY_SHORTS'
+  else
+    raise "Producto no manejado en los pasos: #{item_name}"
+  end
+end
+
+def resettable_quantity_fields
+  %w[QTY_TENTS QTY_BACKPACKS QTY_GLASSES QTY_SOCKS QTY_BOOTS QTY_SHORTS]
+end
+
 Given('abro la pagina principal de GMO demo') do
   visit('http://demo.borland.com/gmopost/')
+end
+
+Then('veo los accesos {string}, {string} y {string}') do |enter_text, about_text, browser_text|
+  expect(page).to have_button(enter_text)
+  expect(page).to have_button(about_text)
+  expect(page).to have_button(browser_text)
 end
 
 When('ingreso al catalogo en linea') do
@@ -22,17 +45,14 @@ Then('veo los 6 productos con su campo de cantidad') do
 end
 
 When('agrego {int} {string} al carrito y envio el pedido') do |qty, item_name|
-  field_name = case item_name
-               when '3 Person Dome Tent' then 'QTY_TENTS'
-               when 'External Frame Backpack' then 'QTY_BACKPACKS'
-               when 'Glacier Sun Glasses' then 'QTY_GLASSES'
-               when 'Padded Socks' then 'QTY_SOCKS'
-               when 'Hiking Boots' then 'QTY_BOOTS'
-               when 'Back Country Shorts' then 'QTY_SHORTS'
-               else
-                 raise "Producto no manejado en los pasos: #{item_name}"
-               end
+  field_name = quantity_field_for(item_name)
   fill_in(field_name, with: qty)
+  click_button('Place An Order')
+end
+
+When('agrego {int} {string} y {int} {string} al carrito y envio el pedido') do |qty1, item1, qty2, item2|
+  fill_in(quantity_field_for(item1), with: qty1)
+  fill_in(quantity_field_for(item2), with: qty2)
   click_button('Place An Order')
 end
 
@@ -50,6 +70,41 @@ end
 Given('tengo {int} {string} en el resumen del pedido') do |qty, item_name|
   step 'estoy en el catalogo en linea de GMO'
   step "agrego #{qty} \"#{item_name}\" al carrito y envio el pedido"
+end
+
+When('intento enviar el pedido sin seleccionar cantidades') do
+  click_button('Place An Order')
+  @alert_text = page.driver.browser.switch_to.alert.text
+  page.driver.browser.switch_to.alert.accept
+end
+
+Then('aparece el aviso de pedido vacio y sigo en el catalogo') do
+  expect(@alert_text).to eq('Please Order Something First')
+  expect(page.current_url).to match(/online-catalog\.htm/)
+  expect(page).to have_content('These are the items currently available')
+end
+
+When('marco cantidades de ejemplo y restablezco el formulario') do
+  resettable_quantity_fields.each_with_index do |field, index|
+    fill_in(field, with: index + 1)
+  end
+  click_button('Reset Form')
+end
+
+Then('todas las cantidades vuelven a {string}') do |expected_value|
+  resettable_quantity_fields.each do |field|
+    expect(find("input[name='#{field}']").value).to eq(expected_value)
+  end
+end
+
+Then('el detalle del pedido muestra subtotal {string}, impuesto {string}, envio {string} y total {string}') do |subtotal, tax, shipping, grand_total|
+  expect(page).to have_content('Product Total')
+  expect(page).to have_content(subtotal)
+  expect(page).to have_content(tax)
+  expect(page).to have_content('Shipping')
+  expect(page).to have_content(shipping)
+  expect(page).to have_content('Grand Total')
+  expect(page).to have_content(grand_total)
 end
 
 When('completo el formulario de envio y pago con datos de ejemplo') do
