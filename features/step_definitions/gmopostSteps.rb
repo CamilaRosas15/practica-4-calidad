@@ -25,6 +25,11 @@ Then('veo los accesos {string}, {string} y {string}') do |enter_text, about_text
   expect(page).to have_button(browser_text)
 end
 
+When('reviso los accesos principales del home') do
+  expect(page).to have_content('GMO OnLine')
+  expect(page).to have_selector('input[value="Enter GMO OnLine"]')
+end
+
 When('ingreso al catalogo en linea') do
   click_button('Enter GMO OnLine')
 end
@@ -95,6 +100,11 @@ Then('todas las cantidades vuelven a {string}') do |expected_value|
   resettable_quantity_fields.each do |field|
     expect(find("input[name='#{field}']").value).to eq(expected_value)
   end
+end
+
+Then('los botones de accion del catalogo estan disponibles') do
+  expect(page).to have_button('Place An Order', disabled: false)
+  expect(page).to have_button('Reset Form', disabled: false)
 end
 
 Then('el detalle del pedido muestra subtotal {string}, impuesto {string}, envio {string} y total {string}') do |subtotal, tax, shipping, grand_total|

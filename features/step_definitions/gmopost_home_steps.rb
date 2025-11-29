@@ -23,6 +23,11 @@ Then('veo la pagina de prueba de navegadores') do
   expect(page).to have_content('All Browsers Are Not Created Equal')
 end
 
+Then('regreso al home de GMO') do
+  visit('http://demo.borland.com/gmopost/')
+  expect(page).to have_content('GMO OnLine')
+end
+
 Then('veo el enlace de contacto por correo') do
   link_text = 'Please let us know how you like our site.'
   expect(page).to have_link(link_text, href: /^mailto:/)

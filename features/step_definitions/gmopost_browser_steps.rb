@@ -17,8 +17,15 @@ Then('veo el texto animado de advertencia') do
   expect(page).to have_content("Sometimes Even Left and Right Doesn't Mean Anything")
 end
 
-When('abro el enlace de Java Applet') do
-  find('a[href="javaapplet.htm"]').click
+When('abro el enlace de {string}') do |destino|
+  case destino
+  when 'Java Applet'
+    find('a[href="javaapplet.htm"]').click
+  when 'ActiveX'
+    find('a[href="activex.htm"]').click
+  else
+    raise "Destino no soportado: #{destino}"
+  end
 end
 
 Then('se muestra la pagina de Java Applet') do
@@ -26,15 +33,16 @@ Then('se muestra la pagina de Java Applet') do
   expect(page).to have_content('Sample Java Applet')
 end
 
-When('abro el enlace de ActiveX') do
-  find('a[href="activex.htm"]').click
-end
-
 Then('se muestra la pagina de ActiveX Components') do
   expect(page.current_url).to match(/activex\.htm/)
   expect(page).to have_content('ActiveX TextField')
   expect(page).to have_content('ActiveX ComboBox')
   expect(page).to have_content('ActiveX Button')
+end
+
+Then('regreso a la pagina de prueba de navegadores') do
+  visit('http://demo.borland.com/gmopost/browser-test.htm')
+  expect(page).to have_content('All Browsers Are Not Created Equal')
 end
 
 When('activo el boton de alineacion lateral') do

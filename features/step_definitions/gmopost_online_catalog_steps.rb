@@ -22,6 +22,12 @@ Then('todas las cantidades muestran {string} por defecto') do |valor|
   end
 end
 
+Then('veo el producto {string} con codigo {string} y precio {string}') do |producto, codigo, precio|
+  fila = all('table tr').find { |tr| tr.has_text?(codigo) && tr.has_text?(producto) }
+  expect(fila).to_not be_nil
+  expect(fila).to have_content(precio)
+end
+
 Then('cada cantidad tiene validacion de solo digitos') do
   resettable_quantity_fields.each do |field|
     expect(find("input[name='#{field}']")['onblur']).to include('OnlyDigits')
