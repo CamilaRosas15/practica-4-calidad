@@ -47,8 +47,10 @@ end
 When(/^send my registration form$/) do
   #close ad popup 
   sleep 3
-  #press button
-  find(:xpath,'/html/body/div[4]/div/div/div/div/div/div/div[1]').click  
+  if page.has_xpath?("//div[@data-v-17c36348 and contains(@class,'cb-box__wrapper-row')]", wait: 2)
+    find(:xpath, "//div[@data-v-17c36348 and contains(@class,'cb-box__wrapper-row')]").click
+  end
+
   xpath_base = '/html/body/div[2]/table/tbody/tr/td[2]/table/tbody/tr[4]/td/table/tbody/tr/td[2]/table/tbody/tr[5]/td/form/table/tbody/tr[17]/td/input'
   find(:xpath, xpath_base).click
 end
