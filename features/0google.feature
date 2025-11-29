@@ -20,4 +20,3 @@ Scenario: Test Houston Dynamo Website
   |Lyle Ayes     |Owner/Vice Chairman      |
   |James Harden  |Investor/Owner           |
   |Tim Howard    |Investor/Owner           |
-
