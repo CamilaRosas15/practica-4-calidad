@@ -45,12 +45,19 @@ When(/^I enter the required fields as show below$/) do |table|
 end
 
 When(/^send my registration form$/) do
-  #close ad popup 
-  sleep 3
-  #press button
-  find(:xpath,'/html/body/div[4]/div/div/div/div/div/div/div[1]').click  
-  xpath_base = '/html/body/div[2]/table/tbody/tr/td[2]/table/tbody/tr[4]/td/table/tbody/tr/td[2]/table/tbody/tr[5]/td/form/table/tbody/tr[17]/td/input'
-  find(:xpath, xpath_base).click
+  # cerrar popup si aparece (anuncios intermitentes en guru99)
+  popup_xpath = '/html/body/div[4]/div/div/div/div/div/div/div[1]'
+  if page.has_xpath?(popup_xpath, wait: 2)
+    find(:xpath, popup_xpath).click
+  end
+
+  # enviar formulario de registro
+  if page.has_selector?('input[name="submit"]', wait: 3)
+    find('input[name="submit"]').click
+  else
+    xpath_base = '/html/body/div[2]/table/tbody/tr/td[2]/table/tbody/tr[4]/td/table/tbody/tr/td[2]/table/tbody/tr[5]/td/form/table/tbody/tr[17]/td/input'
+    find(:xpath, xpath_base).click
+  end
 end
 
 Then(/^the confirmation screen is show$/) do
