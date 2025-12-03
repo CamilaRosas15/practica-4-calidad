@@ -1,0 +1,773 @@
+Directory structure:
+└── Practica/
+    ├── features/
+    │   ├── gmopost_browser.feature
+    │   ├── gmopost_home.feature
+    │   ├── gmopost_online_catalog.feature
+    │   ├── gmopost_scenarios.feature
+    │   ├── step_definitions/
+    │   │   ├── gmopost_browser_steps.rb
+    │   │   ├── gmopost_home_steps.rb
+    │   │   ├── gmopost_online_catalog_steps.rb
+    │   │   └── gmopostSteps.rb
+    │   └── support/
+    │       ├── env.rb
+    │       └── hooks.rb
+    └── reports/
+        ├── 20251124F0.html
+        ├── 20251124F1.html
+        ├── 20251124F2.html
+        └── resumen_gmopost.html
+
+================================================
+FILE: features/gmopost_browser.feature
+================================================
+@gmopost
+Feature: Pagina Browser Test de GMO (http://demo.borland.com/gmopost/browser-test.htm)
+  Background:
+    Given abro la pagina de prueba de navegadores de GMO
+    And veo la cabecera "All Browsers Are Not Created Equal"
+
+  Scenario: Mostrar cabecera y recursos graficos
+    Then veo los iconos de navegadores y tecnologias
+    And veo el texto animado de advertencia
+    And veo el enlace de contacto por correo
+
+  Scenario Outline: Navegar a recursos embebidos
+    When abro el enlace de "<destino>"
+    Then <pagina_destino>
+    And regreso a la pagina de prueba de navegadores
+    Examples:
+      | destino        | pagina_destino                           |
+      | Java Applet    | se muestra la pagina de Java Applet      |
+      | ActiveX        | se muestra la pagina de ActiveX Components |
+
+  Scenario: Verificar el boton de alineacion y su alerta
+    When activo el boton de alineacion lateral
+    Then veo el mensaje de alerta de alineacion y permanezco en la pagina de prueba
+
+
+
+================================================
+FILE: features/gmopost_home.feature
+================================================
+@gmopost
+Feature: Home de GMO (http://demo.borland.com/gmopost/)
+  Background:
+    Given abro la pagina principal de GMO demo
+    And veo la advertencia de demostracion y fecha "Last updated: July 10, 1997."
+
+  Scenario: Mostrar titulo y mensaje de bienvenida con leyenda
+    Then veo el titulo "GMO OnLine" y el mensaje de bienvenida "Welcome to Green Mountain Outpost's OnLine Catalog!"
+    And veo el enlace de contacto por correo
+
+  Scenario Outline: Ver botones principales disponibles y navegaciÃ³n
+    When presiono el boton "<boton>" desde el home
+    Then <resultado>
+    And regreso al home de GMO
+    Examples:
+      | boton              | resultado                                   |
+      | Enter GMO OnLine   | se carga la pagina del catalogo en linea    |
+      | About The GMO Site | veo la pagina de informacion del sitio      |
+      | Browser Test Page  | veo la pagina de prueba de navegadores      |
+
+  Scenario: Validar footer de sitio demo
+    Then veo el enlace de contacto por correo
+    And veo la advertencia de demostracion y fecha "Last updated: July 10, 1997."
+
+
+
+================================================
+FILE: features/gmopost_online_catalog.feature
+================================================
+@gmopost
+Feature: Catalogo en linea de GMO (http://demo.borland.com/gmopost/online-catalog.htm)
+  Background:
+    Given estoy en el catalogo en linea de GMO
+
+  Scenario: Ver todos los productos con sus codigos y precios
+    Then veo los productos disponibles con sus codigos y precios
+    And los botones de accion del catalogo estan disponibles
+
+  Scenario Outline: Validar precio y codigo por producto
+    Then veo el producto "<producto>" con codigo "<codigo>" y precio "<precio>"
+    And todas las cantidades muestran "0" por defecto
+    Examples:
+      | codigo | producto                | precio    |
+      | 1000   | 3 Person Dome Tent      | $ 299.99  |
+      | 1001   | External Frame Backpack | $ 179.95  |
+      | 1002   | Glacier Sun Glasses     | $ 67.99   |
+      | 1003   | Padded Socks            | $ 19.99   |
+      | 1004   | Hiking Boots            | $ 109.90  |
+      | 1005   | Back Country Shorts     | $ 24.95   |
+
+  Scenario: Validar que las cantidades inician en cero y solo permiten numeros
+    Then todas las cantidades muestran "0" por defecto
+    And cada cantidad tiene validacion de solo digitos
+    And los botones de accion del catalogo estan disponibles
+
+  Scenario: Impedir enviar un pedido vacio desde el catalogo
+    When intento enviar el pedido sin seleccionar cantidades
+    Then aparece el aviso de pedido vacio y sigo en el catalogo
+    And todas las cantidades muestran "0" por defecto
+
+  Scenario: Restablecer el formulario del catalogo
+    When marco cantidades de ejemplo y restablezco el formulario
+    Then todas las cantidades vuelven a "0"
+    And los botones de accion del catalogo estan disponibles
+
+  Scenario: Enviar 2 pares de medias y ver el resumen con totales
+    When agrego 2 "Padded Socks" al carrito y envio el pedido
+    Then el resumen muestra "Padded Socks" con cantidad 2 y total de producto "$ 39.98"
+    And el detalle del pedido muestra subtotal "$ 39.98", impuesto "$ 2.00", envio "$ 5.00" y total "$ 46.98"
+
+
+
+================================================
+FILE: features/gmopost_scenarios.feature
+================================================
+@gmopost @smoke
+Feature: Smoke test de GMO demo (http://demo.borland.com/gmopost/)
+  Background:
+    Given abro la pagina principal de GMO demo
+    And veo la advertencia de demostracion y fecha "Last updated: July 10, 1997."
+
+  Scenario: Validar la pagina de inicio y sus accesos rapidos
+    When reviso los accesos principales del home
+    Then veo los accesos "Enter GMO OnLine", "About The GMO Site" y "Browser Test Page"
+    And veo el enlace de contacto por correo
+
+  Scenario: Ver el catalogo y sus 6 productos con datos visibles
+    When ingreso al catalogo en linea
+    Then veo los 6 productos con su campo de cantidad
+    And veo los productos disponibles con sus codigos y precios
+    And todas las cantidades muestran "0" por defecto
+    And los botones de accion del catalogo estan disponibles
+
+  Scenario: No permitir enviar un pedido vacio
+    When ingreso al catalogo en linea
+    And intento enviar el pedido sin seleccionar cantidades
+    Then aparece el aviso de pedido vacio y sigo en el catalogo
+    And todas las cantidades muestran "0" por defecto
+
+  Scenario: Restablecer el formulario limpia todas las cantidades
+    When ingreso al catalogo en linea
+    And marco cantidades de ejemplo y restablezco el formulario
+    Then todas las cantidades vuelven a "0"
+    And los botones de accion del catalogo estan disponibles
+
+  Scenario Outline: Calcular totales individuales
+    When ingreso al catalogo en linea
+    And agrego <cantidad> "<producto>" al carrito y envio el pedido
+    Then el resumen muestra "<producto>" con cantidad <cantidad> y total de producto "<total_producto>"
+    And el total general mostrado es "<total_general>"
+    Examples:
+      | cantidad | producto               | total_producto | total_general |
+      | 1        | 3 Person Dome Tent     | $ 299.99       | $ 319.99      |
+      | 3        | Glacier Sun Glasses    | $ 203.97       | $ 219.17      |
+      | 2        | Padded Socks           | $ 39.98        | $ 46.98       |
+
+  Scenario: Calcular totales con carpa y mochila
+    When ingreso al catalogo en linea
+    And agrego 1 "3 Person Dome Tent" y 1 "External Frame Backpack" al carrito y envio el pedido
+    Then el detalle del pedido muestra subtotal "$ 479.94", impuesto "$ 24.00", envio "$ 5.00" y total "$ 508.94"
+
+  Scenario: Completar el checkout con datos de prueba
+    Given tengo 1 "3 Person Dome Tent" en el resumen del pedido
+    When completo el formulario de envio y pago con datos de ejemplo
+    Then veo la pagina de confirmacion con el mensaje de agradecimiento
+
+
+
+================================================
+FILE: features/step_definitions/gmopost_browser_steps.rb
+================================================
+Given('abro la pagina de prueba de navegadores de GMO') do
+  visit('http://demo.borland.com/gmopost/browser-test.htm')
+end
+
+Then('veo la cabecera {string}') do |titulo|
+  expect(page).to have_content(titulo)
+end
+
+Then('veo los iconos de navegadores y tecnologias') do
+  expect(page).to have_css('img[alt="Netscape"]')
+  expect(page).to have_css('img[alt="Internet Explorer"]')
+  expect(page).to have_css('a[href="javaapplet.htm"] img')
+  expect(page).to have_css('a[href="activex.htm"] img')
+end
+
+Then('veo el texto animado de advertencia') do
+  expect(page).to have_content("Sometimes Even Left and Right Doesn't Mean Anything")
+end
+
+When('abro el enlace de {string}') do |destino|
+  case destino
+  when 'Java Applet'
+    find('a[href="javaapplet.htm"]').click
+  when 'ActiveX'
+    find('a[href="activex.htm"]').click
+  else
+    raise "Destino no soportado: #{destino}"
+  end
+end
+
+Then('se muestra la pagina de Java Applet') do
+  expect(page.current_url).to match(/javaapplet\.htm/)
+  expect(page).to have_content('Sample Java Applet')
+end
+
+Then('se muestra la pagina de ActiveX Components') do
+  expect(page.current_url).to match(/activex\.htm/)
+  expect(page).to have_content('ActiveX TextField')
+  expect(page).to have_content('ActiveX ComboBox')
+  expect(page).to have_content('ActiveX Button')
+end
+
+Then('regreso a la pagina de prueba de navegadores') do
+  visit('http://demo.borland.com/gmopost/browser-test.htm')
+  expect(page).to have_content('All Browsers Are Not Created Equal')
+end
+
+When('activo el boton de alineacion lateral') do
+  find('input[name="B2"]').click
+  @browser_alert_text = page.driver.browser.switch_to.alert.text
+  page.driver.browser.switch_to.alert.accept
+end
+
+Then('veo el mensaje de alerta de alineacion y permanezco en la pagina de prueba') do
+  expect(@browser_alert_text).to eq('This button AND the GMO image should be on the right edge of the page!')
+  expect(page.current_url).to match(/browser-test\.htm/)
+  expect(page).to have_css('input[name="I3"][type="image"]')
+end
+
+
+
+================================================
+FILE: features/step_definitions/gmopost_home_steps.rb
+================================================
+Then('veo el titulo {string} y el mensaje de bienvenida {string}') do |titulo, mensaje|
+  expect(page).to have_content(titulo)
+  expect(page).to have_content(mensaje)
+end
+
+When('presiono el boton {string} desde el home') do |texto_boton|
+  click_button(texto_boton)
+end
+
+Then('se carga la pagina del catalogo en linea') do
+  expect(page.current_url).to match(/online-catalog\.htm/)
+  expect(page).to have_content('These are the items currently available')
+end
+
+Then('veo la pagina de informacion del sitio') do
+  expect(page.current_url).to match(/about\.htm/)
+  expect(page).to have_content('About This Site')
+  expect(page).to have_content('DO NOT ENTER REAL BILLING OR SHIPPING INFORMATION')
+end
+
+Then('veo la pagina de prueba de navegadores') do
+  expect(page.current_url).to match(/browser-test\.htm/)
+  expect(page).to have_content('All Browsers Are Not Created Equal')
+end
+
+Then('regreso al home de GMO') do
+  visit('http://demo.borland.com/gmopost/')
+  expect(page).to have_content('GMO OnLine')
+end
+
+Then('veo el enlace de contacto por correo') do
+  link_text = 'Please let us know how you like our site.'
+  expect(page).to have_link(link_text, href: /^mailto:/)
+end
+
+Then('veo la advertencia de demostracion y fecha {string}') do |ultima_actualizacion|
+  expect(page).to have_content('sample web site for demonstration purposes only')
+  expect(page).to have_content(ultima_actualizacion)
+end
+
+
+
+================================================
+FILE: features/step_definitions/gmopost_online_catalog_steps.rb
+================================================
+Then('veo los productos disponibles con sus codigos y precios') do
+  productos = [
+    ['1000', '3 Person Dome Tent', '$ 299.99'],
+    ['1001', 'External Frame Backpack', '$ 179.95'],
+    ['1002', 'Glacier Sun Glasses', '$ 67.99'],
+    ['1003', 'Padded Socks', '$ 19.99'],
+    ['1004', 'Hiking Boots', '$ 109.90'],
+    ['1005', 'Back Country Shorts', '$ 24.95']
+  ]
+
+  productos.each do |codigo, nombre, precio|
+    expect(page).to have_content(codigo)
+    expect(page).to have_content(nombre)
+    expect(page).to have_content(precio)
+  end
+  expect(all('input[name^="QTY_"]').size).to eq(6)
+end
+
+Then('todas las cantidades muestran {string} por defecto') do |valor|
+  resettable_quantity_fields.each do |field|
+    expect(find("input[name='#{field}']").value).to eq(valor)
+  end
+end
+
+Then('veo el producto {string} con codigo {string} y precio {string}') do |producto, codigo, precio|
+  fila = all('table tr').find { |tr| tr.has_text?(codigo) && tr.has_text?(producto) }
+  expect(fila).to_not be_nil
+  expect(fila).to have_content(precio)
+end
+
+Then('cada cantidad tiene validacion de solo digitos') do
+  resettable_quantity_fields.each do |field|
+    expect(find("input[name='#{field}']")['onblur']).to include('OnlyDigits')
+  end
+end
+
+
+
+================================================
+FILE: features/step_definitions/gmopostSteps.rb
+================================================
+def quantity_field_for(item_name)
+  case item_name
+  when '3 Person Dome Tent' then 'QTY_TENTS'
+  when 'External Frame Backpack' then 'QTY_BACKPACKS'
+  when 'Glacier Sun Glasses' then 'QTY_GLASSES'
+  when 'Padded Socks' then 'QTY_SOCKS'
+  when 'Hiking Boots' then 'QTY_BOOTS'
+  when 'Back Country Shorts' then 'QTY_SHORTS'
+  else
+    raise "Producto no manejado en los pasos: #{item_name}"
+  end
+end
+
+def resettable_quantity_fields
+  %w[QTY_TENTS QTY_BACKPACKS QTY_GLASSES QTY_SOCKS QTY_BOOTS QTY_SHORTS]
+end
+
+Given('abro la pagina principal de GMO demo') do
+  visit('http://demo.borland.com/gmopost/')
+end
+
+Then('veo los accesos {string}, {string} y {string}') do |enter_text, about_text, browser_text|
+  expect(page).to have_button(enter_text)
+  expect(page).to have_button(about_text)
+  expect(page).to have_button(browser_text)
+end
+
+When('reviso los accesos principales del home') do
+  expect(page).to have_content('GMO OnLine')
+  expect(page).to have_selector('input[value="Enter GMO OnLine"]')
+end
+
+When('ingreso al catalogo en linea') do
+  click_button('Enter GMO OnLine')
+end
+
+Given('estoy en el catalogo en linea de GMO') do
+  step 'abro la pagina principal de GMO demo'
+  step 'ingreso al catalogo en linea'
+end
+
+Then('veo los 6 productos con su campo de cantidad') do
+  expect(all('input[name^="QTY_"]').size).to eq(6)
+  expect(page).to have_content('3 Person Dome Tent')
+  expect(page).to have_content('External Frame Backpack')
+  expect(page).to have_content('Glacier Sun Glasses')
+  expect(page).to have_content('Padded Socks')
+  expect(page).to have_content('Hiking Boots')
+  expect(page).to have_content('Back Country Shorts')
+end
+
+When('agrego {int} {string} al carrito y envio el pedido') do |qty, item_name|
+  field_name = quantity_field_for(item_name)
+  fill_in(field_name, with: qty)
+  click_button('Place An Order')
+end
+
+When('agrego {int} {string} y {int} {string} al carrito y envio el pedido') do |qty1, item1, qty2, item2|
+  fill_in(quantity_field_for(item1), with: qty1)
+  fill_in(quantity_field_for(item2), with: qty2)
+  click_button('Place An Order')
+end
+
+Then('el resumen muestra {string} con cantidad {int} y total de producto {string}') do |item_name, qty, total|
+  expect(page).to have_content(item_name)
+  expect(page).to have_content(qty.to_s)
+  expect(page).to have_content(total)
+end
+
+Then('el total general mostrado es {string}') do |grand_total|
+  expect(page).to have_content('Grand Total')
+  expect(page).to have_content(grand_total)
+end
+
+Given('tengo {int} {string} en el resumen del pedido') do |qty, item_name|
+  step 'estoy en el catalogo en linea de GMO'
+  step "agrego #{qty} \"#{item_name}\" al carrito y envio el pedido"
+end
+
+When('intento enviar el pedido sin seleccionar cantidades') do
+  click_button('Place An Order')
+  @alert_text = page.driver.browser.switch_to.alert.text
+  page.driver.browser.switch_to.alert.accept
+end
+
+Then('aparece el aviso de pedido vacio y sigo en el catalogo') do
+  expect(@alert_text).to eq('Please Order Something First')
+  expect(page.current_url).to match(/online-catalog\.htm/)
+  expect(page).to have_content('These are the items currently available')
+end
+
+When('marco cantidades de ejemplo y restablezco el formulario') do
+  resettable_quantity_fields.each_with_index do |field, index|
+    fill_in(field, with: index + 1)
+  end
+  click_button('Reset Form')
+end
+
+Then('todas las cantidades vuelven a {string}') do |expected_value|
+  resettable_quantity_fields.each do |field|
+    expect(find("input[name='#{field}']").value).to eq(expected_value)
+  end
+end
+
+Then('los botones de accion del catalogo estan disponibles') do
+  expect(page).to have_button('Place An Order', disabled: false)
+  expect(page).to have_button('Reset Form', disabled: false)
+end
+
+Then('el detalle del pedido muestra subtotal {string}, impuesto {string}, envio {string} y total {string}') do |subtotal, tax, shipping, grand_total|
+  expect(page).to have_content('Product Total')
+  expect(page).to have_content(subtotal)
+  expect(page).to have_content(tax)
+  expect(page).to have_content('Shipping')
+  expect(page).to have_content(shipping)
+  expect(page).to have_content('Grand Total')
+  expect(page).to have_content(grand_total)
+end
+
+When('completo el formulario de envio y pago con datos de ejemplo') do
+  click_button('Proceed With Order')
+
+  fill_in('billName', with: 'Test User')
+  fill_in('billAddress', with: '123 Main St')
+  fill_in('billCity', with: 'Cochabamba')
+  fill_in('billState', with: 'CB')
+  fill_in('billZipCode', with: '00000')
+  fill_in('billPhone', with: '5551234567')
+  fill_in('billEmail', with: 'test@example.com')
+
+  select('Visa', from: 'CardType')
+  fill_in('CardNumber', with: '4111111111111111')
+  fill_in('CardDate', with: '12/25')
+
+  check('shipSameAsBill') if page.has_unchecked_field?('shipSameAsBill')
+  click_button('Place The Order')
+end
+
+Then('veo la pagina de confirmacion con el mensaje de agradecimiento') do
+  expect(page).to have_content('Thank you for shopping with Green Mountain Outpost')
+end
+
+
+
+================================================
+FILE: features/support/env.rb
+================================================
+begin require 'rspec/expectations'; rescue LoadError; require 'spec/expectations'; end
+require 'capybara'
+require 'capybara/dsl'
+require 'capybara/cucumber'
+require 'capybara-screenshot/cucumber'
+
+#PTravel Settings
+ENV['USER']="Pepazo"
+ENV['PSW']="ILoveQA"
+
+Capybara.default_driver = :selenium
+
+# Set the host the Capybara tests should be run against
+Capybara.app_host = ENV["CAPYBARA_HOST"]
+
+# Set the time (in seconds) Capybara should wait for elements to appear on the page
+Capybara.default_max_wait_time = 15
+Capybara.default_driver = :selenium
+Capybara.app_host = "https://cba.ucb.edu.bo/"
+
+class CapybaraDriverRegistrar
+  # register a Selenium driver for the given browser to run on the localhost
+  def self.register_selenium_driver(browser)
+    Capybara.register_driver :selenium do |app|
+      Capybara::Selenium::Driver.new(app, :browser => browser)
+    end
+  end
+
+end
+# Register various Selenium drivers
+#CapybaraDriverRegistrar.register_selenium_driver(:internet_explorer)
+#CapybaraDriverRegistrar.register_selenium_driver(:firefox)
+CapybaraDriverRegistrar.register_selenium_driver(:chrome)
+Capybara.run_server = false
+#World(Capybara)
+
+
+
+
+================================================
+FILE: features/support/hooks.rb
+================================================
+
+After do 
+  Capybara.reset_sessions!
+end
+
+Before '@maximize' do
+  page.driver.browser.manage.window.maximize
+end
+
+Before '@gmopost' do
+  Capybara.reset_sessions!
+end
+
+
+
+================================================
+FILE: reports/20251124F0.html
+================================================
+Error reading file with 'cp1252': 'charmap' codec can't decode byte 0x9d in position 1069955: character maps to <undefined>
+
+
+================================================
+FILE: reports/20251124F1.html
+================================================
+Error reading file with 'cp1252': 'charmap' codec can't decode byte 0x9d in position 1094192: character maps to <undefined>
+
+
+================================================
+FILE: reports/20251124F2.html
+================================================
+Error reading file with 'cp1252': 'charmap' codec can't decode byte 0x9d in position 1079483: character maps to <undefined>
+
+
+================================================
+FILE: reports/resumen_gmopost.html
+================================================
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Resumen de Features GMOPOST</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --card: #1f2937;
+      --accent: #22c55e;
+      --accent-2: #7c3aed;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: #2d3748;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at 20% 20%, rgba(124,58,237,0.15), transparent 30%),
+                  radial-gradient(circle at 80% 10%, rgba(34,197,94,0.18), transparent 25%),
+                  radial-gradient(circle at 50% 80%, rgba(59,130,246,0.15), transparent 25%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 40px 24px 80px;
+    }
+    header {
+      max-width: 1080px;
+      margin: 0 auto 32px;
+      padding: 24px 28px;
+      background: linear-gradient(135deg, rgba(34,197,94,0.2), rgba(124,58,237,0.2));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    p.lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .grid {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 18px 12px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.28);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(124,58,237,0.14), rgba(34,197,94,0.08));
+      opacity: 0.9;
+      pointer-events: none;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      position: relative;
+      z-index: 1;
+    }
+    .meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      position: relative;
+      z-index: 1;
+    }
+    .pill {
+      background: rgba(34,197,94,0.12);
+      color: #bbf7d0;
+      border: 1px solid rgba(34,197,94,0.4);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.2px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      list-style: none;
+      position: relative;
+      z-index: 1;
+    }
+    ul li {
+      margin: 6px 0;
+      padding-left: 12px;
+      position: relative;
+      color: var(--text);
+      line-height: 1.4;
+    }
+    ul li::before {
+      content: "â—†";
+      position: absolute;
+      left: -6px;
+      color: var(--accent-2);
+      font-size: 10px;
+      top: 4px;
+    }
+    .footer {
+      max-width: 1080px;
+      margin: 32px auto 0;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+    @media (max-width: 640px) {
+      body { padding: 24px 16px 60px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Suite BDD GMOPOST</h1>
+    <p class="lead">Resumen de los features y escenarios aÃ±adidos para el sitio demo de GMO (demo.borland.com/gmopost).</p>
+  </header>
+
+  <section class="grid">
+    <article class="card">
+      <h2>Smoke test general</h2>
+      <div class="meta">
+        <span class="pill">8 escenarios</span>
+        <span>features/gmopost_scenarios.feature</span>
+      </div>
+      <ul>
+        <li>Validar la pÃ¡gina de inicio y accesos rÃ¡pidos</li>
+        <li>Ver catÃ¡logo y sus 6 productos</li>
+        <li>No permitir enviar pedido vacÃ­o</li>
+        <li>Restablecer formulario de cantidades</li>
+        <li>Agregar 2 carpas y ver resumen del pedido</li>
+        <li>Calcular total de 3 lentes Glacier</li>
+        <li>Totales con carpa y mochila</li>
+        <li>Completar checkout con datos de prueba</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h2>PÃ¡gina Home</h2>
+      <div class="meta">
+        <span class="pill">6 escenarios</span>
+        <span>features/gmopost_home.feature</span>
+      </div>
+      <ul>
+        <li>Mostrar tÃ­tulo y mensaje de bienvenida</li>
+        <li>Ver botones principales disponibles</li>
+        <li>Entrar al catÃ¡logo desde el home</li>
+        <li>Revisar la informaciÃ³n del sitio</li>
+        <li>Abrir la pÃ¡gina de prueba de navegadores</li>
+        <li>Validar enlace de contacto y nota de demostraciÃ³n</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h2>Browser Test</h2>
+      <div class="meta">
+        <span class="pill">4 escenarios</span>
+        <span>features/gmopost_browser.feature</span>
+      </div>
+      <ul>
+        <li>Mostrar cabecera y recursos grÃ¡ficos</li>
+        <li>Abrir el ejemplo de Java Applet</li>
+        <li>Abrir la pÃ¡gina de ActiveX</li>
+        <li>Verificar botÃ³n de alineaciÃ³n y su alerta</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h2>CatÃ¡logo en lÃ­nea</h2>
+      <div class="meta">
+        <span class="pill">5 escenarios</span>
+        <span>features/gmopost_online_catalog.feature</span>
+      </div>
+      <ul>
+        <li>Ver productos con cÃ³digos y precios</li>
+        <li>Validar cantidades por defecto y OnlyDigits</li>
+        <li>Impedir pedido vacÃ­o desde el catÃ¡logo</li>
+        <li>Restablecer el formulario del catÃ¡logo</li>
+        <li>Pedido de medias con totales detallados</li>
+      </ul>
+    </article>
+  </section>
+
+  <div class="footer">
+    Generado para la sesiÃ³n actual. Todos los escenarios estÃ¡n redactados en espaÃ±ol siguiendo estilo BDD imperativo.
+  </div>
+</body>
+</html>
+
+
