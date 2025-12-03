@@ -1,0 +1,4346 @@
+[
+  {
+    "id": "pagina-browser-test-de-gmo-(http://demo.borland.com/gmopost/browser-test.htm)",
+    "uri": "features/gmopost_browser.feature",
+    "keyword": "Feature",
+    "name": "Pagina Browser Test de GMO (http://demo.borland.com/gmopost/browser-test.htm)",
+    "description": "",
+    "line": 2,
+    "tags": [
+      {
+        "name": "@gmopost",
+        "line": 1
+      }
+    ],
+    "elements": [
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina de prueba de navegadores de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:1"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5513351200
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la cabecera \"All Browsers Are Not Created Equal\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78748800
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5200
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9200
+            }
+          }
+        ]
+      },
+      {
+        "id": "pagina-browser-test-de-gmo-(http://demo.borland.com/gmopost/browser-test.htm);mostrar-cabecera-y-recursos-graficos",
+        "keyword": "Scenario",
+        "name": "Mostrar cabecera y recursos graficos",
+        "description": "",
+        "line": 7,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo los iconos de navegadores y tecnologias",
+            "line": 8,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 170942100
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo el texto animado de advertencia",
+            "line": 9,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30863000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo el enlace de contacto por correo",
+            "line": 10,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47499000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 203425700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17400
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina de prueba de navegadores de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:1"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 294552500
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la cabecera \"All Browsers Are Not Created Equal\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78155800
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6800
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10200
+            }
+          }
+        ]
+      },
+      {
+        "id": "pagina-browser-test-de-gmo-(http://demo.borland.com/gmopost/browser-test.htm);navegar-a-recursos-embebidos;;2",
+        "keyword": "Scenario Outline",
+        "name": "Navegar a recursos embebidos",
+        "description": "",
+        "line": 18,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "abro el enlace de \"Java Applet\"",
+            "line": 13,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 829144500
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "se muestra la pagina de Java Applet",
+            "line": 14,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47578400
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "regreso a la pagina de prueba de navegadores",
+            "line": 15,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 345388600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 278667400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28500
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina de prueba de navegadores de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:1"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 306821700
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la cabecera \"All Browsers Are Not Created Equal\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62222800
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11900
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17500
+            }
+          }
+        ]
+      },
+      {
+        "id": "pagina-browser-test-de-gmo-(http://demo.borland.com/gmopost/browser-test.htm);navegar-a-recursos-embebidos;;3",
+        "keyword": "Scenario Outline",
+        "name": "Navegar a recursos embebidos",
+        "description": "",
+        "line": 19,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "abro el enlace de \"ActiveX\"",
+            "line": 13,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 481333600
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "se muestra la pagina de ActiveX Components",
+            "line": 14,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 157053900
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "regreso a la pagina de prueba de navegadores",
+            "line": 15,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 421676200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 235443800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9500
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina de prueba de navegadores de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:1"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 327639600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la cabecera \"All Browsers Are Not Created Equal\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 61559500
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6200
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9900
+            }
+          }
+        ]
+      },
+      {
+        "id": "pagina-browser-test-de-gmo-(http://demo.borland.com/gmopost/browser-test.htm);verificar-el-boton-de-alineacion-y-su-alerta",
+        "keyword": "Scenario",
+        "name": "Verificar el boton de alineacion y su alerta",
+        "description": "",
+        "line": 21,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "activo el boton de alineacion lateral",
+            "line": 22,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 220072400
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "veo el mensaje de alerta de alineacion y permanezco en la pagina de prueba",
+            "line": 23,
+            "match": {
+              "location": "features/step_definitions/gmopost_browser_steps.rb:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46939200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 261511800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home-de-gmo-(http://demo.borland.com/gmopost/)",
+    "uri": "features/gmopost_home.feature",
+    "keyword": "Feature",
+    "name": "Home de GMO (http://demo.borland.com/gmopost/)",
+    "description": "",
+    "line": 2,
+    "tags": [
+      {
+        "name": "@gmopost",
+        "line": 1
+      }
+    ],
+    "elements": [
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 388592400
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 122006200
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14900
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29000
+            }
+          }
+        ]
+      },
+      {
+        "id": "home-de-gmo-(http://demo.borland.com/gmopost/);mostrar-titulo-y-mensaje-de-bienvenida-con-leyenda",
+        "keyword": "Scenario",
+        "name": "Mostrar titulo y mensaje de bienvenida con leyenda",
+        "description": "",
+        "line": 7,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el titulo \"GMO OnLine\" y el mensaje de bienvenida \"Welcome to Green Mountain Outpost's OnLine Catalog!\"",
+            "line": 8,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:1"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94450300
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo el enlace de contacto por correo",
+            "line": 9,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62605300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 220036900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45600
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60144300
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 109710500
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9200
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13200
+            }
+          }
+        ]
+      },
+      {
+        "id": "home-de-gmo-(http://demo.borland.com/gmopost/);ver-botones-principales-disponibles-y-navegación;;2",
+        "keyword": "Scenario Outline",
+        "name": "Ver botones principales disponibles y navegación",
+        "description": "",
+        "line": 17,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "presiono el boton \"Enter GMO OnLine\" desde el home",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 672855300
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "se carga la pagina del catalogo en linea",
+            "line": 13,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 63552100
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "regreso al home de GMO",
+            "line": 14,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78493900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186161100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21900
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 76055600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 125795800
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14300
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18300
+            }
+          }
+        ]
+      },
+      {
+        "id": "home-de-gmo-(http://demo.borland.com/gmopost/);ver-botones-principales-disponibles-y-navegación;;3",
+        "keyword": "Scenario Outline",
+        "name": "Ver botones principales disponibles y navegación",
+        "description": "",
+        "line": 18,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "presiono el boton \"About The GMO Site\" desde el home",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 453174700
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "veo la pagina de informacion del sitio",
+            "line": 13,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 139558000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "regreso al home de GMO",
+            "line": 14,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 76080800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 234027200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12700
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62045700
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107780500
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8200
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11500
+            }
+          }
+        ]
+      },
+      {
+        "id": "home-de-gmo-(http://demo.borland.com/gmopost/);ver-botones-principales-disponibles-y-navegación;;4",
+        "keyword": "Scenario Outline",
+        "name": "Ver botones principales disponibles y navegación",
+        "description": "",
+        "line": 19,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "presiono el boton \"Browser Test Page\" desde el home",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 407393200
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "veo la pagina de prueba de navegadores",
+            "line": 13,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46500000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "regreso al home de GMO",
+            "line": 14,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77494800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 234044500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 40600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19100
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 90027400
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140623400
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 59700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 55700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 22500
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26200
+            }
+          }
+        ]
+      },
+      {
+        "id": "home-de-gmo-(http://demo.borland.com/gmopost/);validar-footer-de-sitio-demo",
+        "keyword": "Scenario",
+        "name": "Validar footer de sitio demo",
+        "description": "",
+        "line": 21,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el enlace de contacto por correo",
+            "line": 22,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47452800
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 23,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78406500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 250063200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11600
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm)",
+    "uri": "features/gmopost_online_catalog.feature",
+    "keyword": "Feature",
+    "name": "Catalogo en linea de GMO (http://demo.borland.com/gmopost/online-catalog.htm)",
+    "description": "",
+    "line": 2,
+    "tags": [
+      {
+        "name": "@gmopost",
+        "line": 1
+      }
+    ],
+    "elements": [
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 248804500
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5000
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8200
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);ver-todos-los-productos-con-sus-codigos-y-precios",
+        "keyword": "Scenario",
+        "name": "Ver todos los productos con sus codigos y precios",
+        "description": "",
+        "line": 6,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo los productos disponibles con sus codigos y precios",
+            "line": 7,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:1"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 606624100
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "los botones de accion del catalogo estan disponibles",
+            "line": 8,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92842700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 250246900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14900
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 263543000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 37700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6800
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9800
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);validar-precio-y-codigo-por-producto;;2",
+        "keyword": "Scenario Outline",
+        "name": "Validar precio y codigo por producto",
+        "description": "",
+        "line": 15,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el producto \"3 Person Dome Tent\" con codigo \"1000\" y precio \"$ 299.99\"",
+            "line": 11,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173197500
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186790400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 235194500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12600
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 280023800
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 22000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7000
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11000
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);validar-precio-y-codigo-por-producto;;3",
+        "keyword": "Scenario Outline",
+        "name": "Validar precio y codigo por producto",
+        "description": "",
+        "line": 16,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el producto \"External Frame Backpack\" con codigo \"1001\" y precio \"$ 179.95\"",
+            "line": 11,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140183500
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 203089200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 216438600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19800
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 309052900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10400
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14200
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);validar-precio-y-codigo-por-producto;;4",
+        "keyword": "Scenario Outline",
+        "name": "Validar precio y codigo por producto",
+        "description": "",
+        "line": 17,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el producto \"Glacier Sun Glasses\" con codigo \"1002\" y precio \"$ 67.99\"",
+            "line": 11,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 108443500
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186042600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202599600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 42500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24800
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 277666800
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14500
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17700
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);validar-precio-y-codigo-por-producto;;5",
+        "keyword": "Scenario Outline",
+        "name": "Validar precio y codigo por producto",
+        "description": "",
+        "line": 18,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el producto \"Padded Socks\" con codigo \"1003\" y precio \"$ 19.99\"",
+            "line": 11,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 142150600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 199669600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 218459900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15600
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 277208900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9000
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11800
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);validar-precio-y-codigo-por-producto;;6",
+        "keyword": "Scenario Outline",
+        "name": "Validar precio y codigo por producto",
+        "description": "",
+        "line": 19,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el producto \"Hiking Boots\" con codigo \"1004\" y precio \"$ 109.90\"",
+            "line": 11,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 126161200
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 203137000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 247013000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12200
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 247520700
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 130700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 65500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16300
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 22400
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);validar-precio-y-codigo-por-producto;;7",
+        "keyword": "Scenario Outline",
+        "name": "Validar precio y codigo por producto",
+        "description": "",
+        "line": 20,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "veo el producto \"Back Country Shorts\" con codigo \"1005\" y precio \"$ 24.95\"",
+            "line": 11,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140036300
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 217285900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 232847800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 57800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28400
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 259031200
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 240900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 130400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19200
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38400
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);validar-que-las-cantidades-inician-en-cero-y-solo-permiten-numeros",
+        "keyword": "Scenario",
+        "name": "Validar que las cantidades inician en cero y solo permiten numeros",
+        "description": "",
+        "line": 22,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Then ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 23,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 248665700
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "cada cantidad tiene validacion de solo digitos",
+            "line": 24,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186602700
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "los botones de accion del catalogo estan disponibles",
+            "line": 25,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94159600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 217818000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14900
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 280811900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7900
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9700
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);impedir-enviar-un-pedido-vacio-desde-el-catalogo",
+        "keyword": "Scenario",
+        "name": "Impedir enviar un pedido vacio desde el catalogo",
+        "description": "",
+        "line": 27,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "intento enviar el pedido sin seleccionar cantidades",
+            "line": 28,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 203404000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "aparece el aviso de pedido vacio y sigo en el catalogo",
+            "line": 29,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:84"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94582000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 30,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 187380000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 281356800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 298900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38900
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 310445600
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4600
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10000
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);restablecer-el-formulario-del-catalogo",
+        "keyword": "Scenario",
+        "name": "Restablecer el formulario del catalogo",
+        "description": "",
+        "line": 32,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "marco cantidades de ejemplo y restablezco el formulario",
+            "line": 33,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:90"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 827001800
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "todas las cantidades vuelven a \"0\"",
+            "line": 34,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:97"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 188532800
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "los botones de accion del catalogo estan disponibles",
+            "line": 35,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93631900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 232967200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16300
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "estoy en el catalogo en linea de GMO",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 308812900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7200
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21700
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogo-en-linea-de-gmo-(http://demo.borland.com/gmopost/online-catalog.htm);enviar-2-pares-de-medias-y-ver-el-resumen-con-totales",
+        "keyword": "Scenario",
+        "name": "Enviar 2 pares de medias y ver el resumen con totales",
+        "description": "",
+        "line": 37,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "agrego 2 \"Padded Socks\" al carrito y envio el pedido",
+            "line": 38,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 657981800
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "el resumen muestra \"Padded Socks\" con cantidad 2 y total de producto \"$ 39.98\"",
+            "line": 39,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94134200
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "el detalle del pedido muestra subtotal \"$ 39.98\", impuesto \"$ 2.00\", envio \"$ 5.00\" y total \"$ 46.98\"",
+            "line": 40,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:113"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 154738500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140415400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16400
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/)",
+    "uri": "features/gmopost_scenarios.feature",
+    "keyword": "Feature",
+    "name": "Smoke test de GMO demo (http://demo.borland.com/gmopost/)",
+    "description": "",
+    "line": 2,
+    "tags": [
+      {
+        "name": "@gmopost",
+        "line": 1
+      },
+      {
+        "name": "@smoke",
+        "line": 1
+      }
+    ],
+    "elements": [
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44729600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93879300
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10200
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19400
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);validar-la-pagina-de-inicio-y-sus-accesos-rapidos",
+        "keyword": "Scenario",
+        "name": "Validar la pagina de inicio y sus accesos rapidos",
+        "description": "",
+        "line": 7,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "reviso los accesos principales del home",
+            "line": 8,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78329300
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "veo los accesos \"Enter GMO OnLine\", \"About The GMO Site\" y \"Browser Test Page\"",
+            "line": 9,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93102400
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo el enlace de contacto por correo",
+            "line": 10,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47401400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 231634100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15900
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60981100
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 110205900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11900
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17800
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);ver-el-catalogo-y-sus-6-productos-con-datos-visibles",
+        "keyword": "Scenario",
+        "name": "Ver el catalogo y sus 6 productos con datos visibles",
+        "description": "",
+        "line": 12,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "ingreso al catalogo en linea",
+            "line": 13,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202684000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "veo los 6 productos con su campo de cantidad",
+            "line": 14,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 437586000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo los productos disponibles con sus codigos y precios",
+            "line": 15,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:1"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 595870600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 16,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 187790900
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "los botones de accion del catalogo estan disponibles",
+            "line": 17,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93906100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 281907600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18700
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 75242600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 109196000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 64300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 66300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17000
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24400
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);no-permitir-enviar-un-pedido-vacio",
+        "keyword": "Scenario",
+        "name": "No permitir enviar un pedido vacio",
+        "description": "",
+        "line": 19,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "ingreso al catalogo en linea",
+            "line": 20,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 171509900
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "intento enviar el pedido sin seleccionar cantidades",
+            "line": 21,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202999400
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "aparece el aviso de pedido vacio y sigo en el catalogo",
+            "line": 22,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:84"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77335900
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "todas las cantidades muestran \"0\" por defecto",
+            "line": 23,
+            "match": {
+              "location": "features/step_definitions/gmopost_online_catalog_steps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 201675100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 283161800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9800
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77475400
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92920900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4600
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7400
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);restablecer-el-formulario-limpia-todas-las-cantidades",
+        "keyword": "Scenario",
+        "name": "Restablecer el formulario limpia todas las cantidades",
+        "description": "",
+        "line": 25,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "ingreso al catalogo en linea",
+            "line": 26,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172008600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "marco cantidades de ejemplo y restablezco el formulario",
+            "line": 27,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:90"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 933249700
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "todas las cantidades vuelven a \"0\"",
+            "line": 28,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:97"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 218346600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "los botones de accion del catalogo estan disponibles",
+            "line": 29,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93424300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 216647600
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 42900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21600
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60060800
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 124556400
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 40300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10400
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18700
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);calcular-totales-individuales;;2",
+        "keyword": "Scenario Outline",
+        "name": "Calcular totales individuales",
+        "description": "",
+        "line": 38,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "ingreso al catalogo en linea",
+            "line": 32,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 218325500
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "agrego 1 \"3 Person Dome Tent\" al carrito y envio el pedido",
+            "line": 33,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 732674000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "el resumen muestra \"3 Person Dome Tent\" con cantidad 1 y total de producto \"$ 299.99\"",
+            "line": 34,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 91985400
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "el total general mostrado es \"$ 319.99\"",
+            "line": 35,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31639100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 155833400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 199000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15800
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28959600
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77470400
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14500
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15700
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);calcular-totales-individuales;;3",
+        "keyword": "Scenario Outline",
+        "name": "Calcular totales individuales",
+        "description": "",
+        "line": 39,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "ingreso al catalogo en linea",
+            "line": 32,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 155800900
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "agrego 3 \"Glacier Sun Glasses\" al carrito y envio el pedido",
+            "line": 33,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 609734200
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "el resumen muestra \"Glacier Sun Glasses\" con cantidad 3 y total de producto \"$ 203.97\"",
+            "line": 34,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77938000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "el total general mostrado es \"$ 219.17\"",
+            "line": 35,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31237200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173441200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9800
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45686000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94034400
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24400
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6500
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11700
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);calcular-totales-individuales;;4",
+        "keyword": "Scenario Outline",
+        "name": "Calcular totales individuales",
+        "description": "",
+        "line": 40,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "ingreso al catalogo en linea",
+            "line": 32,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 156121000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "agrego 2 \"Padded Socks\" al carrito y envio el pedido",
+            "line": 33,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 625154900
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "el resumen muestra \"Padded Socks\" con cantidad 2 y total de producto \"$ 39.98\"",
+            "line": 34,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93587400
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "el total general mostrado es \"$ 46.98\"",
+            "line": 35,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47274200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 171618200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29000
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14500
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44954800
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78247000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 82300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49500
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9400
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11500
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);calcular-totales-con-carpa-y-mochila",
+        "keyword": "Scenario",
+        "name": "Calcular totales con carpa y mochila",
+        "description": "",
+        "line": 42,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "When ",
+            "name": "ingreso al catalogo en linea",
+            "line": 43,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 139621100
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "agrego 1 \"3 Person Dome Tent\" y 1 \"External Frame Backpack\" al carrito y envio el pedido",
+            "line": 44,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 720753000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "el detalle del pedido muestra subtotal \"$ 479.94\", impuesto \"$ 24.00\", envio \"$ 5.00\" y total \"$ 508.94\"",
+            "line": 45,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:113"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 171703900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172093100
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 22700
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9700
+            }
+          }
+        ]
+      },
+      {
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "line": 3,
+        "type": "background",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "abro la pagina principal de GMO demo",
+            "line": 4,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45058500
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "veo la advertencia de demostracion y fecha \"Last updated: July 10, 1997.\"",
+            "line": 5,
+            "match": {
+              "location": "features/step_definitions/gmopost_home_steps.rb:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 108102600
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17200
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17300
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4700
+            }
+          },
+          {
+            "match": {
+              "location": "features/support/hooks.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7100
+            }
+          }
+        ]
+      },
+      {
+        "id": "smoke-test-de-gmo-demo-(http://demo.borland.com/gmopost/);completar-el-checkout-con-datos-de-prueba",
+        "keyword": "Scenario",
+        "name": "Completar el checkout con datos de prueba",
+        "description": "",
+        "line": 47,
+        "type": "scenario",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "tengo 1 \"3 Person Dome Tent\" en el resumen del pedido",
+            "line": 48,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:73"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 829140700
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "completo el formulario de envio y pago con datos de ejemplo",
+            "line": 49,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:120"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2620035100
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "veo la pagina de confirmacion con el mensaje de agradecimiento",
+            "line": 50,
+            "match": {
+              "location": "features/step_definitions/gmopostSteps.rb:139"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 61721400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@gmopost",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "features/support/hooks.rb:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 156829800
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-screenshot-1.0.26/lib/capybara-screenshot/cucumber.rb:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21900
+            }
+          },
+          {
+            "match": {
+              "location": "capybara-3.40.0/lib/capybara/cucumber.rb:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10400
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

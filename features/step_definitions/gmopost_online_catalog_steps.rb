@@ -9,27 +9,33 @@ Then('veo los productos disponibles con sus codigos y precios') do
   ]
 
   productos.each do |codigo, nombre, precio|
-    expect(page).to have_content(codigo)
-    expect(page).to have_content(nombre)
-    expect(page).to have_content(precio)
+    fila = find(:xpath, "//tr[td[normalize-space()='#{codigo}'] and td[a/strong[contains(normalize-space(), '#{nombre}')]]]")
+    fila.find('td', text: precio)
   end
-  expect(all('input[name^="QTY_"]').size).to eq(6)
+  all(:xpath, "//input[starts-with(@name,'QTY_')]", count: 6)
 end
 
 Then('todas las cantidades muestran {string} por defecto') do |valor|
-  resettable_quantity_fields.each do |field|
-    expect(find("input[name='#{field}']").value).to eq(valor)
+  resettable_quantity_fields.each_with_index do |field, index|
+    input = if index.even?
+              find(:css, "input[name='#{field}'][value='#{valor}']")
+            else
+              find(:xpath, "//input[@name='#{field}' and @value='#{valor}']")
+            end
   end
 end
 
 Then('veo el producto {string} con codigo {string} y precio {string}') do |producto, codigo, precio|
-  fila = all('table tr').find { |tr| tr.has_text?(codigo) && tr.has_text?(producto) }
-  expect(fila).to_not be_nil
-  expect(fila).to have_content(precio)
+  fila = find(:xpath, "//tr[td[normalize-space()='#{codigo}'] and td[a/strong[contains(normalize-space(), '#{producto}')]]]")
+  fila.find('td', text: precio)
 end
 
 Then('cada cantidad tiene validacion de solo digitos') do
-  resettable_quantity_fields.each do |field|
-    expect(find("input[name='#{field}']")['onblur']).to include('OnlyDigits')
+  resettable_quantity_fields.each_with_index do |field, index|
+    input = if index.even?
+              find(:css, "input[name='#{field}'][onblur*='OnlyDigits']")
+            else
+              find(:xpath, "//input[@name='#{field}' and contains(@onblur, 'OnlyDigits')]")
+            end
   end
 end

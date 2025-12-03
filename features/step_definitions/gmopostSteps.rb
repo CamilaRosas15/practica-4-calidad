@@ -20,18 +20,18 @@ Given('abro la pagina principal de GMO demo') do
 end
 
 Then('veo los accesos {string}, {string} y {string}') do |enter_text, about_text, browser_text|
-  expect(page).to have_button(enter_text)
-  expect(page).to have_button(about_text)
-  expect(page).to have_button(browser_text)
+  find(:xpath, "//input[@value='#{enter_text}']")
+  find(:css, %(input[name="bAbout"][value="#{about_text}"]))
+  find(:xpath, "//input[@value='#{browser_text}']")
 end
 
 When('reviso los accesos principales del home') do
-  expect(page).to have_content('GMO OnLine')
-  expect(page).to have_selector('input[value="Enter GMO OnLine"]')
+  find(:xpath, "//h1[.//font[contains(normalize-space(), 'GMO OnLine')]]")
+  find(:css, 'input[name="bSubmit"][value="Enter GMO OnLine"]')
 end
 
 When('ingreso al catalogo en linea') do
-  click_button('Enter GMO OnLine')
+  find(:xpath, "//input[@value='Enter GMO OnLine']").click
 end
 
 Given('estoy en el catalogo en linea de GMO') do
@@ -40,36 +40,34 @@ Given('estoy en el catalogo en linea de GMO') do
 end
 
 Then('veo los 6 productos con su campo de cantidad') do
-  expect(all('input[name^="QTY_"]').size).to eq(6)
-  expect(page).to have_content('3 Person Dome Tent')
-  expect(page).to have_content('External Frame Backpack')
-  expect(page).to have_content('Glacier Sun Glasses')
-  expect(page).to have_content('Padded Socks')
-  expect(page).to have_content('Hiking Boots')
-  expect(page).to have_content('Back Country Shorts')
+  all(:css, 'input[name^="QTY_"]', count: 6)
+  find(:xpath, "//tr[td[normalize-space()='1000']]//strong[contains(normalize-space(), '3 Person Dome Tent')]")
+  find(:css, 'tr td a', text: 'External Frame Backpack')
+  find(:xpath, "//tr[td[normalize-space()='1002']]//strong[contains(normalize-space(), 'Glacier Sun Glasses')]")
+  find(:css, 'td', text: 'Padded Socks', match: :first)
+  find(:xpath, "//td[normalize-space()='Hiking Boots']")
+  find(:css, 'td', text: 'Back Country Shorts', match: :first)
 end
 
 When('agrego {int} {string} al carrito y envio el pedido') do |qty, item_name|
   field_name = quantity_field_for(item_name)
-  fill_in(field_name, with: qty)
-  click_button('Place An Order')
+  find(:xpath, "//input[@name='#{field_name}']").set(qty)
+  find(:css, 'input[name="bSubmit"][value="Place An Order"]').click
 end
 
 When('agrego {int} {string} y {int} {string} al carrito y envio el pedido') do |qty1, item1, qty2, item2|
-  fill_in(quantity_field_for(item1), with: qty1)
-  fill_in(quantity_field_for(item2), with: qty2)
-  click_button('Place An Order')
+  find(:css, "input[name='#{quantity_field_for(item1)}']").set(qty1)
+  find(:xpath, "//input[@name='#{quantity_field_for(item2)}']").set(qty2)
+  find(:css, 'input[name="bSubmit"][value="Place An Order"]').click
 end
 
 Then('el resumen muestra {string} con cantidad {int} y total de producto {string}') do |item_name, qty, total|
-  expect(page).to have_content(item_name)
-  expect(page).to have_content(qty.to_s)
-  expect(page).to have_content(total)
+  fila = find(:xpath, "//tr[td[normalize-space()='#{qty}'] and td[a/strong[contains(normalize-space(), '#{item_name}')]]]")
+  fila.find(:xpath, ".//td[contains(normalize-space(), '#{total}')]", match: :first)
 end
 
 Then('el total general mostrado es {string}') do |grand_total|
-  expect(page).to have_content('Grand Total')
-  expect(page).to have_content(grand_total)
+  find(:xpath, "//tr[td/strong[contains(normalize-space(), 'Grand Total')]]/td/strong[contains(normalize-space(), '#{grand_total}')]")
 end
 
 Given('tengo {int} {string} en el resumen del pedido') do |qty, item_name|
@@ -84,9 +82,9 @@ When('intento enviar el pedido sin seleccionar cantidades') do
 end
 
 Then('aparece el aviso de pedido vacio y sigo en el catalogo') do
-  expect(@alert_text).to eq('Please Order Something First')
-  expect(page.current_url).to match(/online-catalog\.htm/)
-  expect(page).to have_content('These are the items currently available')
+  raise "Alerta incorrecta: #{@alert_text}" unless @alert_text == 'Please Order Something First'
+  raise "URL incorrecta: #{page.current_url}" unless page.current_url.match(/online-catalog\.htm/)
+  find('body', text: 'These are the items currently available')
 end
 
 When('marco cantidades de ejemplo y restablezco el formulario') do
@@ -98,44 +96,46 @@ end
 
 Then('todas las cantidades vuelven a {string}') do |expected_value|
   resettable_quantity_fields.each do |field|
-    expect(find("input[name='#{field}']").value).to eq(expected_value)
+    find("input[name='#{field}'][value='#{expected_value}']")
   end
 end
 
 Then('los botones de accion del catalogo estan disponibles') do
-  expect(page).to have_button('Place An Order', disabled: false)
-  expect(page).to have_button('Reset Form', disabled: false)
+  find(:css, 'input[type="submit"][value="Place An Order"]', visible: :all)
+  find(:xpath, "//input[@type='reset' and @value='Reset Form']", visible: :all)
+  # Implicitly verified by finding them, but to check disabled state if needed:
+  # find(..., disabled: false) is default for interactions, but here we just check existence and state
+  # If we want to ensure they are NOT disabled:
+  raise "Place Order button is disabled" if find(:css, 'input[type="submit"][value="Place An Order"]', visible: :all).disabled?
+  raise "Reset Form button is disabled" if find(:xpath, "//input[@type='reset' and @value='Reset Form']", visible: :all).disabled?
 end
 
 Then('el detalle del pedido muestra subtotal {string}, impuesto {string}, envio {string} y total {string}') do |subtotal, tax, shipping, grand_total|
-  expect(page).to have_content('Product Total')
-  expect(page).to have_content(subtotal)
-  expect(page).to have_content(tax)
-  expect(page).to have_content('Shipping')
-  expect(page).to have_content(shipping)
-  expect(page).to have_content('Grand Total')
-  expect(page).to have_content(grand_total)
+  find(:xpath, "//tr[td[contains(normalize-space(), 'Product Total')]]/td[contains(normalize-space(), '#{subtotal}')]", match: :first)
+  find(:xpath, "//tr[td[contains(normalize-space(), 'Sales Tax')]]/td[contains(normalize-space(), '#{tax}')]", match: :first)
+  find(:xpath, "//tr[td[contains(normalize-space(), 'Shipping')]]/td[contains(normalize-space(), '#{shipping}')]", match: :first)
+  find(:xpath, "//tr[td/strong[contains(normalize-space(), 'Grand Total')]]/td/strong[contains(normalize-space(), '#{grand_total}')]", match: :first)
 end
 
 When('completo el formulario de envio y pago con datos de ejemplo') do
   click_button('Proceed With Order')
 
-  fill_in('billName', with: 'Test User')
-  fill_in('billAddress', with: '123 Main St')
-  fill_in('billCity', with: 'Cochabamba')
-  fill_in('billState', with: 'CB')
-  fill_in('billZipCode', with: '00000')
-  fill_in('billPhone', with: '5551234567')
-  fill_in('billEmail', with: 'test@example.com')
+  find(:css, 'input[name="billName"]').set('Test User')
+  find(:xpath, "//input[@name='billAddress']").set('123 Main St')
+  find(:css, 'input[name="billCity"]').set('Cochabamba')
+  find(:xpath, "//input[@name='billState']").set('CB')
+  find(:css, 'input[name="billZipCode"]').set('00000')
+  find(:xpath, "//input[@name='billPhone']").set('5551234567')
+  find(:css, 'input[name="billEmail"]').set('test@example.com')
 
-  select('Visa', from: 'CardType')
-  fill_in('CardNumber', with: '4111111111111111')
-  fill_in('CardDate', with: '12/25')
+  find(:css, 'select[name="CardType"] option', text: 'Visa').select_option
+  find(:xpath, "//input[@name='CardNumber']").set('4111111111111111')
+  find(:css, 'input[name="CardDate"]').set('12/25')
 
   check('shipSameAsBill') if page.has_unchecked_field?('shipSameAsBill')
-  click_button('Place The Order')
+  find(:css, 'input[name="bSubmit"][value="Place The Order"]').click
 end
 
 Then('veo la pagina de confirmacion con el mensaje de agradecimiento') do
-  expect(page).to have_content('Thank you for shopping with Green Mountain Outpost')
+  find('body', text: 'Thank you for shopping with Green Mountain Outpost')
 end
