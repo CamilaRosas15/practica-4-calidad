@@ -28,7 +28,6 @@ end
 
 # When agrego los siguientes ítems al pedido con sus cantidades:
 When('agrego los siguientes ítems al pedido con sus cantidades:') do |table|
-  # table.hashes => [{ "Item" => "...", "Quantity" => "..." }, ...]
   table.hashes.each do |row|
     item_name = row['Item']
     qty       = row['Quantity']
@@ -38,6 +37,7 @@ end
 
 When('hago clic en el botón de {string}') do |button_text|
   find("input[type='submit'][name='bSubmit'][value='#{button_text}']").click
+  #find(:css, "input[type='submit'][name='bSubmit'][value='#{button_text}']").click
 end
 
 Then('debería ver el título de la orden como {string}') do |titulo_esperado|
